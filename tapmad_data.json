@@ -2,13 +2,13 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https:\/\/t.me\/sm_iptv_bd",
-    "last_update_time": "01:30:03 PM 01-12-2026",
-    "total_matches": 15,
-    "live_match": 0,
+    "last_update_time": "02:00:12 PM 01-12-2026",
+    "total_matches": 19,
+    "live_match": 4,
     "upcoming_match": 15,
     "matches": [
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 19218,
             "title": "Melbourne Renegades Women vs Brisbane Heat Women",
             "header_name": "Knockout - Women's Big Bash League 2026",
@@ -23,7 +23,7 @@
             "stream_url": ""
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20375,
             "title": "PWD Sports Club Dhaka Wanderers Club",
             "header_name": "MATCHDAY 6 - Federation Cup 2026\/27",
@@ -38,7 +38,7 @@
             "stream_url": ""
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20374,
             "title": "Bangladesh Police FC vs Mohammedan SC Ltd",
             "header_name": "MATCHDAY 6 - Federation Cup 2026\/27",
@@ -53,7 +53,7 @@
             "stream_url": ""
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20373,
             "title": "Bashundhara Kings Arambagh Krira Shangha",
             "header_name": "MATCHDAY 6 - Federation Cup 2026\/27",
@@ -228,6 +228,66 @@
             "category_seo_title": "afc-champions-league-elite-Port FC vs Kashima Antlers",
             "thumbnail": "https:\/\/d34080pnh6e62j.cloudfront.net\/images\/channels\/ChannelFeaturedAppthumb\/1795761338540x302.jpg",
             "tv_image": "https:\/\/d34080pnh6e62j.cloudfront.net\/images\/channels\/ChannelTVImage\/1795761338540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20627,
+            "title": "Knockout Stage Draw",
+            "header_name": "Draw - AFC Women's Champions League 2026\/27",
+            "description": "Watch the AFC Women's Champions League 2025\/26 live online on tapmad. The AFC Women's Champions League 2025\/26 2026 is Asia’s premier international women’s football tournament, featuring top national teams competing for continental glory and qualification to global championships. Watch the AFC Women's Asian Cup on 03-Dec at 01:00 PM on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-03 19:00:00",
+            "seo_title": "afc-women-s-champions-league-knockout-stage-draw",
+            "category_seo_title": "AFC Women's Champions League-Knockout Stage Draw",
+            "thumbnail": "https:\/\/d34080pnh6e62j.cloudfront.net\/images\/channels\/ChannelFeaturedAppthumb\/1796026504540x302.jpg",
+            "tv_image": "https:\/\/d34080pnh6e62j.cloudfront.net\/images\/channels\/ChannelTVImage\/1796026504540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20572,
+            "title": "Adelaide United FC (AUS) vs BG Pathum United (THA)",
+            "header_name": "MATCHDAY 6 - AFC Champions League Two 2026\/27",
+            "description": "Watch Adelaide United FC vs BG Pathum United live online on tapmad. The AFC Champions League Two Adelaide United FC vs BG Pathum United match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-03 22:00:00",
+            "seo_title": "afc-champions-league-two",
+            "category_seo_title": "afc-champions-league-two",
+            "thumbnail": "https:\/\/d34080pnh6e62j.cloudfront.net\/images\/channels\/ChannelFeaturedAppthumb\/1796024755540x302.jpg",
+            "tv_image": "https:\/\/d34080pnh6e62j.cloudfront.net\/images\/channels\/ChannelTVImage\/1796024755540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20567,
+            "title": "Lion City Sailors FC (SGP) vs Tai Po FC (HKG)",
+            "header_name": "MATCHDAY 6 - AFC Champions League Two 2026\/27",
+            "description": "Watch Lion City Sailors FC vs Tai Po FC live online on tapmad. The AFC Champions League Two Lion City Sailors FC vs Tai Po FC match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-03 22:00:00",
+            "seo_title": "afc-champions-league-two",
+            "category_seo_title": "afc-champions-league-two",
+            "thumbnail": "https:\/\/d34080pnh6e62j.cloudfront.net\/images\/channels\/ChannelFeaturedAppthumb\/1796024307540x302.jpg",
+            "tv_image": "https:\/\/d34080pnh6e62j.cloudfront.net\/images\/channels\/ChannelTVImage\/1796024307540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20562,
+            "title": "Shanghai Shenhua FC (CHN) vs Preah Khan Reach Svay Rieng FC (CAM)",
+            "header_name": "MATCHDAY 6 - AFC Champions League Two 2026\/27",
+            "description": "Watch Shanghai Shenhua FC vs Preah Khan Reach Svay Rieng FC live online on tapmad. The AFC Champions League Two Shanghai Shenhua FC vs Preah Khan Reach Svay Rieng FC match is scheduled to take place on 03-Dec,  at 04:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-03 22:00:00",
+            "seo_title": "afc-champions-league-two",
+            "category_seo_title": "afc-champions-league-two",
+            "thumbnail": "https:\/\/d34080pnh6e62j.cloudfront.net\/images\/channels\/ChannelFeaturedAppthumb\/1796023017540x302.jpg",
+            "tv_image": "https:\/\/d34080pnh6e62j.cloudfront.net\/images\/channels\/ChannelTVImage\/1796023017540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
