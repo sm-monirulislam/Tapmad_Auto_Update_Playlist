@@ -2,9 +2,9 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "04:01:20 AM 06-12-2026",
-    "total_matches": 23,
-    "live_match": 8,
+    "last_update_time": "04:31:12 AM 06-12-2026",
+    "total_matches": 19,
+    "live_match": 4,
     "upcoming_match": 15,
     "matches": [
         {
@@ -20,7 +20,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796373588540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+            "stream_url": ""
         },
         {
             "status": "LIVE",
@@ -36,66 +36,6 @@
             "is_sports": true,
             "is_channel": true,
             "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
-        },
-        {
-            "status": "LIVE",
-            "content_entity_id": 20657,
-            "title": "Monaco vs Angers",
-            "header_name": "MATCHDAY 13 - French Ligue 1 2026/27",
-            "description": "Watch Monaco vs Angers live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Monaco vs Angers match will take place on 06-Dec, , at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-06 07:45:00",
-            "seo_title": "monaco-vs-angers-ligue-one-live-match",
-            "category_seo_title": "monaco-vs-angers-ligue-one-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110795540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796110795540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "LIVE",
-            "content_entity_id": 20656,
-            "title": "Paris FC vs Le Mans",
-            "header_name": "MATCHDAY 13 - French Ligue 1 2026/27",
-            "description": "Watch Paris FC vs Le Mans live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Paris FC vs Le Mans match will take place on 06-Dec, , at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-06 07:45:00",
-            "seo_title": "paris-fc-vs-le-mans-ligue-one-live-match",
-            "category_seo_title": "paris fc-vs-le mans-ligue-one-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110665540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796110665540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "LIVE",
-            "content_entity_id": 20655,
-            "title": "Strasbourg vs Lorient",
-            "header_name": "MATCHDAY 13 - French Ligue 1 2026/27",
-            "description": "Watch Strasbourg vs Lorient live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Strasbourg vs Lorient match will take place on 06-Dec, , at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-06 07:45:00",
-            "seo_title": "strasbourg-vs-lorient-ligue-one-live-match",
-            "category_seo_title": "strasbourg-vs-lorient-ligue-one-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110520540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796110520540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "LIVE",
-            "content_entity_id": 20654,
-            "title": "Lens vs Le Havre",
-            "header_name": "MATCHDAY 13 - French Ligue 1 2026/27",
-            "description": "Watch Lens vs Le Havre live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lens vs Le Havre match will take place on 06-Dec, , at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-06 07:45:00",
-            "seo_title": "lens-vs-le-havre-ligue-one-live-match",
-            "category_seo_title": "lens-vs-le havre-ligue-one-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796110209540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796110210540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
         },
         {
             "status": "LIVE",
@@ -125,7 +65,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367275540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
+            "stream_url": ""
         },
         {
             "status": "UPCOMING",
