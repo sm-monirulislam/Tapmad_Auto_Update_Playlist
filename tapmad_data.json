@@ -2,9 +2,9 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "08:31:10 PM 05-12-2026",
-    "total_matches": 16,
-    "live_match": 1,
+    "last_update_time": "09:01:10 PM 05-12-2026",
+    "total_matches": 17,
+    "live_match": 2,
     "upcoming_match": 15,
     "matches": [
         {
@@ -20,10 +20,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367060540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+            "stream_url": ""
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20743,
             "title": "Rayo Vallecano vs Levante",
             "header_name": "MATCHDAY 15 - LaLiga 2026/27",
@@ -35,7 +35,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367128540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -243,6 +243,21 @@
             "category_seo_title": "afc fylde-vs-luton town-facup-live-match",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796388195540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796388195540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20972,
+            "title": "Crewe Alexandra vs Plymouth Argyle",
+            "header_name": "2nd Round - FA Cup 2026/27",
+            "description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
+            "start_time_bd": "2026-12-07 03:15:00",
+            "seo_title": "crewe-alexandra-vs-plymouth-argyle-facup-live-match",
+            "category_seo_title": "crewe alexandra-vs-plymouth argyle-facup-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796388299540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796388299540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
