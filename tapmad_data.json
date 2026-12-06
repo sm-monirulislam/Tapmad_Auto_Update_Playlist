@@ -2,26 +2,11 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "11:01:18 PM 06-12-2026",
-    "total_matches": 20,
-    "live_match": 5,
+    "last_update_time": "11:31:21 PM 06-12-2026",
+    "total_matches": 21,
+    "live_match": 6,
     "upcoming_match": 15,
     "matches": [
-        {
-            "status": "LIVE",
-            "content_entity_id": 20971,
-            "title": "AFC Fylde vs Luton Town",
-            "header_name": "2nd Round - FA Cup 2026/27",
-            "description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
-            "start_time_bd": "2026-12-07 02:30:00",
-            "seo_title": "afc-fylde-vs-luton-town-facup-live-match",
-            "category_seo_title": "afc fylde-vs-luton town-facup-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796388195540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796388195540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
         {
             "status": "LIVE",
             "content_entity_id": 20972,
@@ -50,7 +35,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367442540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
+            "stream_url": ""
         },
         {
             "status": "LIVE",
@@ -83,7 +68,7 @@
             "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20973,
             "title": "Plymouth Parkway vs Barnet",
             "header_name": "2nd Round - FA Cup 2026/27",
@@ -95,10 +80,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796388405540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20750,
             "title": "Getafe vs Valencia",
             "header_name": "MATCHDAY 15 - LaLiga 2026/27",
@@ -110,7 +95,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367591540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -303,6 +288,36 @@
             "category_seo_title": "fa cup round 2 review show-facup-live-match",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796391024540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796391024540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20632,
+            "title": "Draw",
+            "header_name": "Draw - AFC U20 Asian Cup China 2027",
+            "description": "The AFC U20 Asian Cup China 2027 Draw will determine the group-stage matchups and tournament path for Asia's top U20 national teams. Discover which teams will be placed together, explore the groups, and see the potential matchups as young football talents prepare to compete for the continental title. Watch the AFC U20 Asian Cup China 2027 Draw live on tapmad via app, web, or Smart TV.",
+            "start_time_bd": "2026-12-08 23:00:00",
+            "seo_title": "afc-u20-asian-cup-china-2027-draw-live",
+            "category_seo_title": "afc-u20-asian-cup-china-2027-draw-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796115758540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796115758540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20592,
+            "title": "Al Shorta (IRQ) vs East Bengal FC (IND)",
+            "header_name": "MATCHDAY 6 - AFC Champions League Two 2026/27",
+            "description": "Watch Al Shorta vs East Bengal FC live online on tapmad. The AFC Champions League Two Al Shorta vs East Bengal FC match is scheduled to take place on 08-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-09 04:00:00",
+            "seo_title": "afc-champions-league-two",
+            "category_seo_title": "afc-champions-league-two",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796283012540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796283012540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
