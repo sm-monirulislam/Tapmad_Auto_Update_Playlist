@@ -2,26 +2,11 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "10:01:14 PM 06-12-2026",
+    "last_update_time": "10:31:19 PM 06-12-2026",
     "total_matches": 20,
     "live_match": 5,
     "upcoming_match": 15,
     "matches": [
-        {
-            "status": "LIVE",
-            "content_entity_id": 20658,
-            "title": "Troyes vs OL",
-            "header_name": "MATCHDAY 13 - French Ligue 1 2026/27",
-            "description": "Watch Troyes vs OL live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Troyes vs OL match will take place on 06-Dec, , at 07:00 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-07 02:00:00",
-            "seo_title": "troyes-vs-ol-ligue-one-live-match",
-            "category_seo_title": "troyes-vs-ol-ligue-one-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796111155540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796111156540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
         {
             "status": "LIVE",
             "content_entity_id": 20971,
@@ -35,7 +20,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796388195540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+            "stream_url": ""
         },
         {
             "status": "LIVE",
@@ -83,7 +68,7 @@
             "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20659,
             "title": "Rennes vs Brest",
             "header_name": "MATCHDAY 13 - French Ligue 1 2026/27",
@@ -95,7 +80,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796110923540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -303,6 +288,21 @@
             "category_seo_title": "laliga--sevilla-vs-malaga-live",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796367840540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367840540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20978,
+            "title": "FA Cup Round 2 Review Show",
+            "header_name": "2nd Round - FA Cup 2026/27",
+            "description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
+            "start_time_bd": "2026-12-08 11:00:00",
+            "seo_title": "fa-cup-round-2-review-show-facup-live-match",
+            "category_seo_title": "fa cup round 2 review show-facup-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796391024540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796391024540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
