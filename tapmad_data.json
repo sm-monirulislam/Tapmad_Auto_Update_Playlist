@@ -2,9 +2,9 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "08:01:13 PM 06-12-2026",
-    "total_matches": 18,
-    "live_match": 3,
+    "last_update_time": "08:31:19 PM 06-12-2026",
+    "total_matches": 19,
+    "live_match": 4,
     "upcoming_match": 15,
     "matches": [
         {
@@ -20,7 +20,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796388087540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
+            "stream_url": ""
         },
         {
             "status": "LIVE",
@@ -53,7 +53,7 @@
             "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20971,
             "title": "AFC Fylde vs Luton Town",
             "header_name": "2nd Round - FA Cup 2026/27",
@@ -65,7 +65,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796388195540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -273,6 +273,21 @@
             "category_seo_title": "afc-champions-league-elite-Al Sadd SC vs Air Force SC",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796200991540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796200991540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20489,
+            "title": "Esteghlal FC (IRN) vs PFC Neftchi (UZB)",
+            "header_name": "MATCHDAY 6 - AFC Champions League Elite 2026/27",
+            "description": "Watch Esteghlal FC vs PFC Neftchi live online on tapmad. The AFC Champions League Elite Esteghlal FC vs PFC Neftchi match is scheduled to take place on 08-Dec,  at 12:15 AM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-08 06:15:00",
+            "seo_title": "afc-champions-league-elite-esteghlal-fc-vs-pfc-neftchi",
+            "category_seo_title": "afc-champions-league-elite-Esteghlal FC vs PFC Neftchi",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796198768540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796198768540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
