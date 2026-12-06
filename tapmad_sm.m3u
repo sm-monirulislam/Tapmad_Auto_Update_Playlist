@@ -3,12 +3,9 @@
 # Playlist name : Tapmad Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 09:31:13 PM 06-12-2026 (BD Time)
-# All channel : 5
+# Last Updated: 10:01:14 PM 06-12-2026 (BD Time)
+# All channel : 4
 #=================================
-
-#EXTINF:-1 tvg-id="tapmad-20658" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796111155540x302.jpg" group-title="Football",Troyes vs OL - MATCHDAY 13 - French Ligue 1 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
 
 #EXTINF:-1 tvg-id="tapmad-20971" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796388195540x302.jpg" group-title="Football",AFC Fylde vs Luton Town - 2nd Round - FA Cup 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
