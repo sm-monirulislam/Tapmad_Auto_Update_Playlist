@@ -2,13 +2,13 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "06:01:09 PM 06-12-2026",
-    "total_matches": 15,
-    "live_match": 0,
+    "last_update_time": "06:31:11 PM 06-12-2026",
+    "total_matches": 17,
+    "live_match": 2,
     "upcoming_match": 15,
     "matches": [
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20970,
             "title": "Salisbury vs Blackpool",
             "header_name": "2nd Round - FA Cup 2026/27",
@@ -20,10 +20,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796388087540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20747,
             "title": "Osasuna vs Elche",
             "header_name": "MATCHDAY 15 - LaLiga 2026/27",
@@ -35,7 +35,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367358540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -228,6 +228,36 @@
             "category_seo_title": "afc-champions-league-elite-Al Wasl FC vs Al Ittihad Club",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796198386540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796198386540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20479,
+            "title": "Al Qadsiah Club (KSA) vs Al Shamal SC (QAT)",
+            "header_name": "MATCHDAY 6 - AFC Champions League Elite 2026/27",
+            "description": "Watch Al Qadsiah Club vs Al Shamal SC live online on tapmad. The AFC Champions League Elite Al Qadsiah Club vs Al Shamal SC match is scheduled to take place on 07-Dec,  at 10:00 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-08 04:00:00",
+            "seo_title": "afc-champions-league-elite-al-qadsiah-club-vs-al-shamal-sc",
+            "category_seo_title": "afc-champions-league-elite-Al Qadsiah Club vs Al Shamal SC",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796197963540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796197963540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20499,
+            "title": "Al Hilal SFC (KSA) vs Al Ain FC (UAE)",
+            "header_name": "MATCHDAY 6 - AFC Champions League Elite 2026/27",
+            "description": "Watch Al Hilal SFC vs Al Ain FC live online on tapmad. The AFC Champions League Elite Al Hilal SFC vs Al Ain FC match is scheduled to take place on 08-Dec,  at 12:15 AM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-08 06:15:00",
+            "seo_title": "afc-champions-league-elite-al-hilal-sfc-vs-al-ain-fc",
+            "category_seo_title": "afc-champions-league-elite-Al Hilal SFC vs Al Ain FC",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796201311540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796201311540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
