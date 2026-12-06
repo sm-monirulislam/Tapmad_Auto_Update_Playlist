@@ -3,15 +3,12 @@
 # Playlist name : Tapmad Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 03:31:11 AM 07-12-2026 (BD Time)
-# All channel : 3
+# Last Updated: 04:01:23 AM 07-12-2026 (BD Time)
+# All channel : 2
 #=================================
 
 #EXTINF:-1 tvg-id="tapmad-20731" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796129012540x302.jpg" group-title="Skateboarding",CT Race 2 - Tamanique - El Salvador - Race 2 - World Downhill Skateboarding Championship (WDSC) 2026
 https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-20660" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796111280540x302.jpg" group-title="Football",Marseille vs Nice - MATCHDAY 13 - French Ligue 1 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
 #EXTINF:-1 tvg-id="tapmad-20742" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796367739540x302.jpg" group-title="Football",Atletico Madrid vs Betis - MATCHDAY 15 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
