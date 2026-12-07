@@ -2,9 +2,9 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "01:01:17 AM 08-12-2026",
-    "total_matches": 19,
-    "live_match": 4,
+    "last_update_time": "01:34:33 AM 08-12-2026",
+    "total_matches": 20,
+    "live_match": 5,
     "upcoming_match": 15,
     "matches": [
         {
@@ -54,21 +54,6 @@
         },
         {
             "status": "LIVE",
-            "content_entity_id": 20977,
-            "title": "FA Cup Round 3 Draw Show",
-            "header_name": "2nd Round - FA Cup 2026/27",
-            "description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
-            "start_time_bd": "2026-12-08 06:35:00",
-            "seo_title": "fa-cup-round-3-draw-show-facup-live-match",
-            "category_seo_title": "fa cup round 3 draw show-facup-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796390835540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796390835540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
-        },
-        {
-            "status": "UPCOMING",
             "content_entity_id": 20974,
             "title": "Guiseley vs Notts County",
             "header_name": "2nd Round - FA Cup 2026/27",
@@ -80,10 +65,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796390488540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20745,
             "title": "Sevilla vs Malaga",
             "header_name": "MATCHDAY 15 - LaLiga 2026/27",
@@ -95,7 +80,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367840540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -288,6 +273,36 @@
             "category_seo_title": "roma-vs-sporting cp-ucl-live-match",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796630710540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630710540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21072,
+            "title": "Aston Villa vs Paris Saint-Germain",
+            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
+            "description": "Watch Aston Villa vs Paris Saint-Germain live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Aston Villa vs Paris Saint-Germain match will take place on 09-Dec, Wednesday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-09 08:00:00",
+            "seo_title": "aston-villa-vs-paris-saint-germain-ucl-live-match",
+            "category_seo_title": "aston villa-vs-paris saint-germain-ucl-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796630579540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630579540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21071,
+            "title": "Bayern Munchen vs Slavia Praha",
+            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
+            "description": "Watch Bayern Munchen vs Slavia Praha live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Bayern Munchen vs Slavia Praha match will take place on 09-Dec, Wednesday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-09 08:00:00",
+            "seo_title": "bayern-munchen-vs-slavia-praha-ucl-live-match",
+            "category_seo_title": "bayern munchen-vs-slavia praha-ucl-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796630313540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630313540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
