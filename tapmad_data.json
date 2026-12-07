@@ -2,9 +2,9 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "11:01:14 PM 07-12-2026",
-    "total_matches": 17,
-    "live_match": 2,
+    "last_update_time": "11:31:15 PM 07-12-2026",
+    "total_matches": 20,
+    "live_match": 5,
     "upcoming_match": 15,
     "matches": [
         {
@@ -38,7 +38,7 @@
             "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20499,
             "title": "Al Hilal SFC (KSA) vs Al Ain FC (UAE)",
             "header_name": "MATCHDAY 6 - AFC Champions League Elite 2026/27",
@@ -50,10 +50,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796201311540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://vodintlv2.in-maa-1.linodeobjects.com/AFC2026/Elite/PERVIEW/AfcElitepromo/master.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20494,
             "title": "Al Sadd SC (QAT) vs Air Force SC (IRQ)",
             "header_name": "MATCHDAY 6 - AFC Champions League Elite 2026/27",
@@ -65,10 +65,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796200991540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://vodintlv2.in-maa-1.linodeobjects.com/AFC2026/Elite/PERVIEW/AfcElitepromo/master.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20489,
             "title": "Esteghlal FC (IRN) vs PFC Neftchi (UZB)",
             "header_name": "MATCHDAY 6 - AFC Champions League Elite 2026/27",
@@ -80,7 +80,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796198768540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://vodintlv2.in-maa-1.linodeobjects.com/AFC2026/Elite/PERVIEW/AfcElitepromo/master.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -258,6 +258,51 @@
             "category_seo_title": "napoli-vs-club brugge-ucl-live-match",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633537540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633537540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21076,
+            "title": "AEK Athens vs Galatasaray",
+            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
+            "description": "Watch AEK Athens vs Galatasaray live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The AEK Athens vs Galatasaray match will take place on 09-Dec, Wednesday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-09 08:00:00",
+            "seo_title": "aek-athens-vs-galatasaray-ucl-live-match",
+            "category_seo_title": "aek athens-vs-galatasaray-ucl-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633398540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633398540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21075,
+            "title": "Barcelona vs Manchester City",
+            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
+            "description": "Watch Barcelona vs Manchester City live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Barcelona vs Manchester City match will take place on 09-Dec, Wednesday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-09 08:00:00",
+            "seo_title": "barcelona-vs-manchester-city-ucl-live-match",
+            "category_seo_title": "barcelona-vs-manchester city-ucl-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796630993540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630993540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21074,
+            "title": "Manchester United vs RB Leipzig",
+            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
+            "description": "Watch Manchester United vs RB Leipzig live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Manchester United vs RB Leipzig match will take place on 09-Dec, Wednesday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-09 08:00:00",
+            "seo_title": "manchester-united-vs-rb-leipzig-ucl-live-match",
+            "category_seo_title": "manchester united-vs-rb leipzig-ucl-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796630863540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630863540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
