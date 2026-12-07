@@ -2,9 +2,9 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "09:01:09 PM 07-12-2026",
-    "total_matches": 16,
-    "live_match": 1,
+    "last_update_time": "09:31:12 PM 07-12-2026",
+    "total_matches": 18,
+    "live_match": 3,
     "upcoming_match": 15,
     "matches": [
         {
@@ -23,7 +23,7 @@
             "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20484,
             "title": "Al Wasl FC (UAE) vs Al Ittihad Club (KSA)",
             "header_name": "MATCHDAY 6 - AFC Champions League Elite 2026/27",
@@ -35,10 +35,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796198386540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20479,
             "title": "Al Qadsiah Club (KSA) vs Al Shamal SC (QAT)",
             "header_name": "MATCHDAY 6 - AFC Champions League Elite 2026/27",
@@ -50,7 +50,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796197963540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -243,6 +243,36 @@
             "category_seo_title": "villarreal-vs-sabah-ucl-live-match",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796629834540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796629834540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20509,
+            "title": "Al Ahli Saudi FC (KSA) vs Shabab Al Ahli (UAE)",
+            "header_name": "MATCHDAY 6 - AFC Champions League Elite 2026/27",
+            "description": "Watch Al Ahli Saudi FC vs Shabab Al Ahli live online on tapmad. The AFC Champions League Elite Al Ahli Saudi FC vs Shabab Al Ahli match is scheduled to take place on 09-Dec,  at 12:15 AM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Elite in HD quality on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-09 06:15:00",
+            "seo_title": "afc-champions-league-elite-al-ahli-saudi-fc-vs-shabab-al-ahli",
+            "category_seo_title": "afc-champions-league-elite-Al Ahli Saudi FC vs Shabab Al Ahli",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796284560540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796284560540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21077,
+            "title": "Napoli vs Club Brugge",
+            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
+            "description": "Watch Napoli vs Club Brugge live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Napoli vs Club Brugge match will take place on 09-Dec, Wednesday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-09 08:00:00",
+            "seo_title": "napoli-vs-club-brugge-ucl-live-match",
+            "category_seo_title": "napoli-vs-club brugge-ucl-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633537540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633537540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
