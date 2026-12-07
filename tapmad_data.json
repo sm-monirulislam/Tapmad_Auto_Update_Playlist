@@ -2,43 +2,13 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "04:31:14 AM 08-12-2026",
-    "total_matches": 17,
-    "live_match": 2,
+    "last_update_time": "05:01:11 AM 08-12-2026",
+    "total_matches": 16,
+    "live_match": 1,
     "upcoming_match": 15,
     "matches": [
         {
             "status": "LIVE",
-            "content_entity_id": 20974,
-            "title": "Guiseley vs Notts County",
-            "header_name": "2nd Round - FA Cup 2026/27",
-            "description": "Watch FA Cup 2026/27 matches live online on tapmad. The Emirates FA Cup is the world's oldest domestic football cup competition, bringing together clubs from across England in an exciting knockout tournament. Follow every stage of the competition, from the early qualifying rounds to the highly anticipated final, as top Premier League clubs and lower-division teams compete for the prestigious FA Cup trophy and a place in European football. Catch all the thrilling FA Cup 2026/27 action and watch your favourite teams compete for glory. Enjoy an ad-free streaming experience on tapmad across the mobile app, TV, and web. Stream FA Cup matches live on tapmad anytime, anywhere!",
-            "start_time_bd": "2026-12-08 07:30:00",
-            "seo_title": "guiseley-vs-notts-county-facup-live-match",
-            "category_seo_title": "guiseley-vs-notts county-facup-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796390488540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796390488540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "LIVE",
-            "content_entity_id": 20745,
-            "title": "Sevilla vs Malaga",
-            "header_name": "MATCHDAY 15 - LaLiga 2026/27",
-            "description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Sevilla vs Malaga live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-08 08:00:00",
-            "seo_title": "laliga-sevilla-vs-malaga-live",
-            "category_seo_title": "laliga--sevilla-vs-malaga-live",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796367840540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796367840540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "UPCOMING",
             "content_entity_id": 20978,
             "title": "FA Cup Round 2 Review Show",
             "header_name": "2nd Round - FA Cup 2026/27",
@@ -50,7 +20,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796391024540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -258,6 +228,21 @@
             "category_seo_title": "bayern munchen-vs-slavia praha-ucl-live-match",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796630313540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630313540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20711,
+            "title": "Australia vs New Zealand",
+            "header_name": "1st Test - New Zealand Tour of Australia 2026/27",
+            "description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 09-Dec-2026 at 07:20 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-09 14:20:00",
+            "seo_title": "aus-vs-nz-1st-test-live",
+            "category_seo_title": "aus-vs-nz-1st-test-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028645540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
