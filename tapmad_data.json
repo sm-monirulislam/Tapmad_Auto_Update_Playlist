@@ -2,41 +2,11 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "01:31:17 AM 09-12-2026",
-    "total_matches": 18,
-    "live_match": 3,
+    "last_update_time": "02:01:28 AM 09-12-2026",
+    "total_matches": 23,
+    "live_match": 8,
     "upcoming_match": 15,
     "matches": [
-        {
-            "status": "LIVE",
-            "content_entity_id": 21070,
-            "title": "Viking vs Feyenoord",
-            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
-            "description": "Watch Viking vs Feyenoord live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Viking vs Feyenoord match will take place on 08-Dec, Tuesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-09 05:45:00",
-            "seo_title": "viking-vs-feyenoord-ucl-live-match",
-            "category_seo_title": "viking-vs-feyenoord-ucl-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796629964540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796629964540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
-        },
-        {
-            "status": "LIVE",
-            "content_entity_id": 21069,
-            "title": "Villarreal vs Sabah",
-            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
-            "description": "Watch Villarreal vs Sabah live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Villarreal vs Sabah match will take place on 08-Dec, Tuesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-09 05:45:00",
-            "seo_title": "villarreal-vs-sabah-ucl-live-match",
-            "category_seo_title": "villarreal-vs-sabah-ucl-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796629834540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796629834540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
-        },
         {
             "status": "LIVE",
             "content_entity_id": 20509,
@@ -53,7 +23,7 @@
             "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 21077,
             "title": "Napoli vs Club Brugge",
             "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
@@ -65,10 +35,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633537540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 21076,
             "title": "AEK Athens vs Galatasaray",
             "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
@@ -80,10 +50,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633398540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 21075,
             "title": "Barcelona vs Manchester City",
             "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
@@ -95,10 +65,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630993540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 21074,
             "title": "Manchester United vs RB Leipzig",
             "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
@@ -113,7 +83,7 @@
             "stream_url": ""
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 21073,
             "title": "Roma vs Sporting CP",
             "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
@@ -125,10 +95,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630710540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a5b5bd11ea540a81c2b41b75b/01a14a5b94ea15fc600b1e3e9683eb/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 21072,
             "title": "Aston Villa vs Paris Saint-Germain",
             "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
@@ -140,10 +110,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630579540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 21071,
             "title": "Bayern Munchen vs Slavia Praha",
             "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
@@ -155,7 +125,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796630313540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -273,6 +243,111 @@
             "category_seo_title": "slovan bratislava-vs-shakhtar donetsk-ucl-live-match",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633799540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633799540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21078,
+            "title": "Real Betis vs Como",
+            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
+            "description": "Watch Real Betis vs Como live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Real Betis vs Como match will take place on 09-Dec, Wednesday, at 10:45 PM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-10 05:45:00",
+            "seo_title": "real-betis-vs-como-ucl-live-match",
+            "category_seo_title": "real betis-vs-como-ucl-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633665540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633665540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21086,
+            "title": "Borussia Dortmund vs Inter",
+            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
+            "description": "Watch Borussia Dortmund vs Inter live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Borussia Dortmund vs Inter match will take place on 10-Dec, Thursday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-10 08:00:00",
+            "seo_title": "borussia-dortmund-vs-inter-ucl-live-match",
+            "category_seo_title": "borussia dortmund-vs-inter-ucl-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796635029540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796635029540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21085,
+            "title": "Liverpool vs Porto",
+            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
+            "description": "Watch Liverpool vs Porto live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Liverpool vs Porto match will take place on 10-Dec, Thursday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-10 08:00:00",
+            "seo_title": "liverpool-vs-porto-ucl-live-match",
+            "category_seo_title": "liverpool-vs-porto-ucl-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796634778540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796634778540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21084,
+            "title": "Lens vs Bodo/Glimt",
+            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
+            "description": "Watch Lens vs Bodo/Glimt live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Lens vs Bodo/Glimt match will take place on 10-Dec, Thursday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-10 08:00:00",
+            "seo_title": "lens-vs-bodo-glimt-ucl-live-match",
+            "category_seo_title": "lens-vs-bodo/glimt-ucl-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796634586540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796634586540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21083,
+            "title": "PSV Eindhoven vs Atletico Madrid",
+            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
+            "description": "Watch PSV Eindhoven vs Atletico Madrid live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The PSV Eindhoven vs Atletico Madrid match will take place on 10-Dec, Thursday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-10 08:00:00",
+            "seo_title": "psv-eindhoven-vs-atletico-madrid-ucl-live-match",
+            "category_seo_title": "psv eindhoven-vs-atletico madrid-ucl-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796634385540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796634385540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21082,
+            "title": "Stuttgart vs LOSC Lille",
+            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
+            "description": "Watch Stuttgart vs LOSC Lille live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The Stuttgart vs LOSC Lille match will take place on 10-Dec, Thursday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-10 08:00:00",
+            "seo_title": "stuttgart-vs-losc-lille-ucl-live-match",
+            "category_seo_title": "stuttgart-vs-losc lille-ucl-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796634241540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796634241540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21081,
+            "title": "LASK vs Fenerbahce",
+            "header_name": "MATCHDAY 6 - UEFA Champions League 2026/27",
+            "description": "Watch LASK vs Fenerbahce live match online on tapmad. The UEFA Champions League is the most-watched club competition in the world. The winners of this league play the UEFA Super Cup final against Europa League winners. The LASK vs Fenerbahce match will take place on 10-Dec, Thursday, at 01:00 AM. Stream all UCL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-10 08:00:00",
+            "seo_title": "lask-vs-fenerbahce-ucl-live-match",
+            "category_seo_title": "lask-vs-fenerbahce-ucl-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796634093540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796634093540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
