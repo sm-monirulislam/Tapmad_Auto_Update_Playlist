@@ -2,43 +2,13 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "10:01:33 PM 09-12-2026",
-    "total_matches": 17,
-    "live_match": 2,
+    "last_update_time": "10:31:15 PM 09-12-2026",
+    "total_matches": 19,
+    "live_match": 4,
     "upcoming_match": 15,
     "matches": [
         {
             "status": "LIVE",
-            "content_entity_id": 20602,
-            "title": "FC Arkadag (TKM) vs Al Jazira Club (UAE)",
-            "header_name": "MATCHDAY 6 - AFC Champions League Two 2026/27",
-            "description": "Watch FC Arkadag vs Al Jazira Club live online on tapmad. The AFC Champions League Two FC Arkadag vs Al Jazira Club match is scheduled to take place on 09-Dec,  at 07:45 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-            "start_time_bd": "2026-12-10 01:45:00",
-            "seo_title": "afc-champions-league-two",
-            "category_seo_title": "afc-champions-league-two",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796379707540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796379707540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "LIVE",
-            "content_entity_id": 20597,
-            "title": "Golgohar Sirjan SC (IRN) vs Al Muharraq SC (BHR)",
-            "header_name": "MATCHDAY 6 - AFC Champions League Two 2026/27",
-            "description": "Watch Golgohar Sirjan SC vs Al Muharraq SC live online on tapmad. The AFC Champions League Two Golgohar Sirjan SC vs Al Muharraq SC match is scheduled to take place on 09-Dec,  at 07:45 PM. The ACL Two is an annual continental club football competition organised by the Asian Football Confederation and contested by Asia's top-division football clubs. Football fans can watch the AFC Champions League Two in HD quality on tapmad via web, app, or smart TV.",
-            "start_time_bd": "2026-12-10 01:45:00",
-            "seo_title": "afc-champions-league-two",
-            "category_seo_title": "afc-champions-league-two",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796379333540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796379333540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "UPCOMING",
             "content_entity_id": 20622,
             "title": "Al Rayyan SC (QAT) vs Al Taawoun FC (KSA)",
             "header_name": "MATCHDAY 6 - AFC Champions League Two 2026/27",
@@ -50,10 +20,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796383719540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20617,
             "title": "Al Nahda Club (OMA) vs Al Faisaly (JOR)",
             "header_name": "MATCHDAY 6 - AFC Champions League Two 2026/27",
@@ -65,10 +35,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796381270540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20612,
             "title": "Al Wahda FC (UAE) vs PFC Nasaf (UZB)",
             "header_name": "MATCHDAY 6 - AFC Champions League Two 2026/27",
@@ -80,10 +50,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796380797540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20607,
             "title": "Al Khaldiya SC (BHR) vs Kuwait SC (KUW)",
             "header_name": "MATCHDAY 6 - AFC Champions League Two 2026/27",
@@ -95,7 +65,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796380453540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -258,6 +228,66 @@
             "category_seo_title": "aus-vs-nz-1st-test-live",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028645540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21091,
+            "title": "Zouad vs Diani",
+            "header_name": "PFL MENA - PFL 2026",
+            "description": "Watch Zouad vs Diani live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Zouad vs Diani fight will take place on 11-Dec, at 08:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
+            "start_time_bd": "2026-12-12 02:00:00",
+            "seo_title": "pfl-2026-zouad-vs-diani-live",
+            "category_seo_title": "pfl-2026-Zouad-vs-Diani-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796641922540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796641922540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20661,
+            "title": "Auxerre vs Toulouse",
+            "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
+            "description": "Watch Auxerre vs Toulouse live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Auxerre vs Toulouse match will take place on 12-Dec, Saturday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-12 07:45:00",
+            "seo_title": "auxerre-vs-toulouse-ligue-one-live-match",
+            "category_seo_title": "auxerre-vs-toulouse-ligue-one-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809240540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809240540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20815,
+            "title": "Melbourne Renegades vs Perth Scorchers",
+            "header_name": "Group Stage - Big Bash League 2026/27",
+            "description": "Watch Big Bash League 2026/27 live on tapmad. The MLR vs PER brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st T20 is scheduled to be played on 12-Dec-2026 at 02:10 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-12 21:10:00",
+            "seo_title": "mlr-vs-per-1st-t20-live",
+            "category_seo_title": "mlr-vs-per-1st-t20-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796218290540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796218290540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21096,
+            "title": "Boris Esperanca vs Samuel",
+            "header_name": "PFL Africa - PFL 2026",
+            "description": "Watch Boris Esperanca vs Samuel live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Boris Esperanca vs Samuel fight will take place on 12-Dec, at 10:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
+            "start_time_bd": "2026-12-13 04:00:00",
+            "seo_title": "pfl-2026-boris-esperanca-vs-samuel-live",
+            "category_seo_title": "pfl-2026-Boris-Esperanca-vs-Samuel-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796642760540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796642760540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
