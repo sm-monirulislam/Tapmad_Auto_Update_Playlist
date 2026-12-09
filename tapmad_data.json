@@ -2,13 +2,13 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "06:01:06 PM 09-12-2026",
-    "total_matches": 15,
-    "live_match": 0,
+    "last_update_time": "07:01:17 PM 09-12-2026",
+    "total_matches": 17,
+    "live_match": 2,
     "upcoming_match": 15,
     "matches": [
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20602,
             "title": "FC Arkadag (TKM) vs Al Jazira Club (UAE)",
             "header_name": "MATCHDAY 6 - AFC Champions League Two 2026/27",
@@ -20,10 +20,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796379707540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://vodintlv2.in-maa-1.linodeobjects.com/promos/AFCTWOPROMO/master.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20597,
             "title": "Golgohar Sirjan SC (IRN) vs Al Muharraq SC (BHR)",
             "header_name": "MATCHDAY 6 - AFC Champions League Two 2026/27",
@@ -35,7 +35,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796379333540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://vodintlv2.in-maa-1.linodeobjects.com/promos/AFCTWOPROMO/master.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -228,6 +228,36 @@
             "category_seo_title": "arsenal-vs-real madrid-ucl-live-match",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796633967540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796633967540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20711,
+            "title": "Australia vs New Zealand",
+            "header_name": "1st Test - New Zealand Tour of Australia 2026/27",
+            "description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 09-Dec-2026 at 07:20 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-10 14:20:00",
+            "seo_title": "aus-vs-nz-1st-test-live",
+            "category_seo_title": "aus-vs-nz-1st-test-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028645540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21091,
+            "title": "Zouad vs Diani",
+            "header_name": "PFL MENA - PFL 2026",
+            "description": "Watch Zouad vs Diani live online on tapmad. The PFL 2026 will feature the world's greatest MMA fighters going up against each other on the grandest stage. The Zouad vs Diani fight will take place on 11-Dec, at 08:00 PM. Enjoy the deadliest knockouts, fierce punches, and match-winning moments in HD and ad-free on tapmad!",
+            "start_time_bd": "2026-12-12 02:00:00",
+            "seo_title": "pfl-2026-zouad-vs-diani-live",
+            "category_seo_title": "pfl-2026-Zouad-vs-Diani-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796641922540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796641922540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
