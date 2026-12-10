@@ -2,9 +2,9 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "01:01:24 AM 11-12-2026",
-    "total_matches": 24,
-    "live_match": 9,
+    "last_update_time": "01:31:38 AM 11-12-2026",
+    "total_matches": 30,
+    "live_match": 15,
     "upcoming_match": 15,
     "matches": [
         {
@@ -143,7 +143,7 @@
             "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 21014,
             "title": "Milan vs Sunderland",
             "header_name": "MATCHDAY 5 - UEFA Europa League 2026/27",
@@ -155,10 +155,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796844896540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 21013,
             "title": "Bournemouth vs Viktoria Plzen",
             "header_name": "MATCHDAY 5 - UEFA Europa League 2026/27",
@@ -170,10 +170,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796844672540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 21012,
             "title": "Lech Poznan vs Ferencvaros",
             "header_name": "MATCHDAY 5 - UEFA Europa League 2026/27",
@@ -185,10 +185,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796844312540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 21011,
             "title": "Levski Sofia vs Lillestrom",
             "header_name": "MATCHDAY 5 - UEFA Europa League 2026/27",
@@ -200,10 +200,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796843645540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 21010,
             "title": "Benfica vs OFI",
             "header_name": "MATCHDAY 5 - UEFA Europa League 2026/27",
@@ -215,10 +215,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796843160540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 21009,
             "title": "Leverkusen vs Besiktas",
             "header_name": "MATCHDAY 5 - UEFA Europa League 2026/27",
@@ -230,52 +230,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796842826540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "UPCOMING",
-            "content_entity_id": 21008,
-            "title": "RB Salzburg vs Sparta Praha",
-            "header_name": "MATCHDAY 5 - UEFA Europa League 2026/27",
-            "description": "Watch RB Salzburg vs Sparta Praha live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-11 08:00:00",
-            "seo_title": "rb-salzburg-vs-sparta-praha-uel-live-match",
-            "category_seo_title": "rb salzburg-vs-sparta praha-uel-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796842372540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796842372540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "UPCOMING",
-            "content_entity_id": 21007,
-            "title": "OL vs Union",
-            "header_name": "MATCHDAY 5 - UEFA Europa League 2026/27",
-            "description": "Watch OL vs Union live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-11 08:00:00",
-            "seo_title": "ol-vs-union-uel-live-match",
-            "category_seo_title": "ol-vs-union-uel-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796841931540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796841931540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "UPCOMING",
-            "content_entity_id": 21006,
-            "title": "Real Sociedad vs Torreense",
-            "header_name": "MATCHDAY 5 - UEFA Europa League 2026/27",
-            "description": "Watch Real Sociedad vs Torreense live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-11 08:00:00",
-            "seo_title": "real-sociedad-vs-torreense-uel-live-match",
-            "category_seo_title": "real sociedad-vs-torreense-uel-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796841580540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796841580540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -363,6 +318,141 @@
             "category_seo_title": "psg-vs-paris fc-ligue-one-live-match",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809380540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809380540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20666,
+            "title": "Angers vs Strasbourg",
+            "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
+            "description": "Watch Angers vs Strasbourg live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Angers vs Strasbourg match will take place on 13-Dec, Sunday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-13 07:45:00",
+            "seo_title": "angers-vs-strasbourg-ligue-one-live-match",
+            "category_seo_title": "angers-vs-strasbourg-ligue-one-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818654540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796818654540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20663,
+            "title": "Le Havre vs Le Mans",
+            "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
+            "description": "Watch Le Havre vs Le Mans live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Le Havre vs Le Mans match will take place on 13-Dec, Sunday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-13 07:45:00",
+            "seo_title": "le-havre-vs-le-mans-ligue-one-live-match",
+            "category_seo_title": "le havre-vs-le mans-ligue-one-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809505540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809505540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20665,
+            "title": "Nice vs Lens",
+            "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
+            "description": "Watch Nice vs Lens live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Nice vs Lens match will take place on 13-Dec, Sunday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-13 07:45:00",
+            "seo_title": "nice-vs-lens-ligue-one-live-match",
+            "category_seo_title": "nice-vs-lens-ligue-one-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809755540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809755540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20664,
+            "title": "Brest vs Troyes",
+            "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
+            "description": "Watch Brest vs Troyes live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Brest vs Troyes match will take place on 13-Dec, Sunday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-13 07:45:00",
+            "seo_title": "brest-vs-troyes-ligue-one-live-match",
+            "category_seo_title": "brest-vs-troyes-ligue-one-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809636540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809636540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20688,
+            "title": "Oliveira vs Lopes",
+            "header_name": "UFC 335 - UFC 2026",
+            "description": "UFC Fight Night Live: Watch Oliveira vs Lopes live online on tapmad. Enjoy watching Oliveira vs Lopes live streaming online in Bangladesh with full match highlights. The fight will start at 08:00 AM on 13-Dec. Boost your adrenaline by watching the  contenders fighting for the title. Witness the fastest knockouts, deadliest fight nights, and bloodiest battles of renowned superstars of mixed martial arts. tapmad will be streaming UFC fights live in Bangladesh via app, web, or smart tv.",
+            "start_time_bd": "2026-12-13 14:00:00",
+            "seo_title": "ufc-fight-night-oliveira-vs-lopes-live",
+            "category_seo_title": "ufc fight night-oliveira vs lopes-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796297219540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796297219540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20715,
+            "title": "India vs Sri Lanka",
+            "header_name": "1st ODI - Sri Lanka Tour of India 2026",
+            "description": "Watch Sri Lanka Tour of India 2026 live on tapmad. The IND vs SL brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st ODI is scheduled to be played on 13-Dec-2026 at 01:30 PM . Fans can watch Sri Lanka Tour of India 2026live on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-13 20:30:00",
+            "seo_title": "ind-vs-sl-1st-odi-live",
+            "category_seo_title": "ind-vs-sl-1st-odi-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796885128540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796885128540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20667,
+            "title": "Lorient vs LOSC",
+            "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
+            "description": "Watch Lorient vs LOSC live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Lorient vs LOSC match will take place on 13-Dec, Sunday, at 07:00 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-14 02:00:00",
+            "seo_title": "lorient-vs-losc-ligue-one-live-match",
+            "category_seo_title": "lorient-vs-losc-ligue-one-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818365540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796818365540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20668,
+            "title": "Rennes vs Monaco",
+            "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
+            "description": "Watch Rennes vs Monaco live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Rennes vs Monaco match will take place on 13-Dec, Sunday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-14 04:15:00",
+            "seo_title": "rennes-vs-monaco-ligue-one-live-match",
+            "category_seo_title": "rennes-vs-monaco-ligue-one-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818529540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796818530540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20669,
+            "title": "OL vs Marseille",
+            "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
+            "description": "Watch OL vs Marseille live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The OL vs Marseille match will take place on 14-Dec, Monday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-14 07:45:00",
+            "seo_title": "ol-vs-marseille-ligue-one-live-match",
+            "category_seo_title": "ol-vs-marseille-ligue-one-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796818787540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796818787540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""

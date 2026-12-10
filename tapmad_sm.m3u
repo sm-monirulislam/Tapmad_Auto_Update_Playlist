@@ -3,8 +3,8 @@
 # Playlist name : Tapmad Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 01:01:24 AM 11-12-2026 (BD Time)
-# All channel : 9
+# Last Updated: 01:31:38 AM 11-12-2026 (BD Time)
+# All channel : 15
 #=================================
 
 #EXTINF:-1 tvg-id="tapmad-21005" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796841241540x302.jpg" group-title="Football",AZ Alkmaar vs Sturm Graz - MATCHDAY 5 - UEFA Europa League 2026/27
@@ -33,4 +33,22 @@ https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea
 
 #EXTINF:-1 tvg-id="tapmad-20997" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796838818540x302.jpg" group-title="Football",Ararat-Armenia vs NEC - MATCHDAY 5 - UEFA Europa League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-21014" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796844896540x302.jpg" group-title="Football",Milan vs Sunderland - MATCHDAY 5 - UEFA Europa League 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-21013" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796844672540x302.jpg" group-title="Football",Bournemouth vs Viktoria Plzen - MATCHDAY 5 - UEFA Europa League 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-21012" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796844312540x302.jpg" group-title="Football",Lech Poznan vs Ferencvaros - MATCHDAY 5 - UEFA Europa League 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-21011" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796843645540x302.jpg" group-title="Football",Levski Sofia vs Lillestrom - MATCHDAY 5 - UEFA Europa League 2026/27
+https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-21010" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796843160540x302.jpg" group-title="Football",Benfica vs OFI - MATCHDAY 5 - UEFA Europa League 2026/27
+https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-21009" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796842826540x302.jpg" group-title="Football",Leverkusen vs Besiktas - MATCHDAY 5 - UEFA Europa League 2026/27
+https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8
 
