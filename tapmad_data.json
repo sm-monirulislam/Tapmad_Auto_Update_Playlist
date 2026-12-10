@@ -2,25 +2,25 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "08:01:11 AM 10-12-2026",
-    "total_matches": 15,
-    "live_match": 0,
+    "last_update_time": "08:31:16 AM 10-12-2026",
+    "total_matches": 16,
+    "live_match": 1,
     "upcoming_match": 15,
     "matches": [
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20711,
             "title": "Australia vs New Zealand",
             "header_name": "1st Test - New Zealand Tour of Australia 2026/27",
             "description": "Watch New Zealand Tour of Australia 2026/27 live on tapmad. The AUS vs NZ brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 09-Dec-2026 at 07:20 AM . Fans can watch New Zealand Tour of Australia 2026/27live on tapmad via web, app, or smart TV.",
-            "start_time_bd": "2026-12-10 14:20:00",
+            "start_time_bd": "2026-12-09 14:20:00",
             "seo_title": "aus-vs-nz-1st-test-live",
             "category_seo_title": "aus-vs-nz-1st-test-live",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028645540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -228,6 +228,21 @@
             "category_seo_title": "benfica-vs-ofi-uel-live-match",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796843160540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796843160540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 21009,
+            "title": "Leverkusen vs Besiktas",
+            "header_name": "MATCHDAY 5 - UEFA Europa League 2026/27",
+            "description": "Watch Leverkusen vs Besiktas live match online on tapmad. The UEFA Europa League is one of Europe's premier club football competitions, bringing together top teams from across the continent for high-intensity matches and unforgettable moments. The winners of this league play the UEFA Super Cup final against Uefa Europa League winners. Stream all UEL matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-11 08:00:00",
+            "seo_title": "leverkusen-vs-besiktas-uel-live-match",
+            "category_seo_title": "leverkusen-vs-besiktas-uel-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796842826540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796842826540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
