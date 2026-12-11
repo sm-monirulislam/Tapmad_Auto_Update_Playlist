@@ -2,9 +2,9 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "01:01:08 AM 12-12-2026",
-    "total_matches": 16,
-    "live_match": 1,
+    "last_update_time": "01:31:23 AM 12-12-2026",
+    "total_matches": 18,
+    "live_match": 3,
     "upcoming_match": 15,
     "matches": [
         {
@@ -23,7 +23,7 @@
             "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20661,
             "title": "Auxerre vs Toulouse",
             "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
@@ -35,10 +35,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809240540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20757,
             "title": "Elche vs Sevilla",
             "header_name": "MATCHDAY 16 - LaLiga 2026/27",
@@ -50,7 +50,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796982252540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://vodintlv2.in-maa-1.linodeobjects.com/LALIGA2026/LaligaPromo/master.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -243,6 +243,36 @@
             "category_seo_title": "nice-vs-lens-ligue-one-live-match",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809755540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809755540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20664,
+            "title": "Brest vs Troyes",
+            "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
+            "description": "Watch Brest vs Troyes live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Brest vs Troyes match will take place on 13-Dec, Sunday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-13 07:45:00",
+            "seo_title": "brest-vs-troyes-ligue-one-live-match",
+            "category_seo_title": "brest-vs-troyes-ligue-one-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809636540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809636540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20663,
+            "title": "Le Havre vs Le Mans",
+            "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
+            "description": "Watch Le Havre vs Le Mans live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The Le Havre vs Le Mans match will take place on 13-Dec, Sunday, at 12:45 AM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-13 07:45:00",
+            "seo_title": "le-havre-vs-le-mans-ligue-one-live-match",
+            "category_seo_title": "le havre-vs-le mans-ligue-one-live-match",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809505540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809505540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
