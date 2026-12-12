@@ -3,10 +3,19 @@
 # Playlist name : Tapmad Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 09:31:15 PM 12-12-2026 (BD Time)
-# All channel : 1
+# Last Updated: 10:01:20 PM 12-12-2026 (BD Time)
+# All channel : 4
 #=================================
 
 #EXTINF:-1 tvg-id="tapmad-20756" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796984951540x302.jpg" group-title="Football",Villarreal vs Rayo Vallecano - MATCHDAY 16 - LaLiga 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-21096" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796642760540x302.jpg" group-title="Mma",Boris Esperanca vs Samuel - PFL Africa - PFL 2026
+https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20677" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796978959540x302.jpg" group-title="Football",Al-Nassr vs Al-Shabab - MATCHDAY 15 - Saudi Pro League 2026/27
+https://tencent-cdn.tapmad.com/v1/01a1456f124d15fc600b1e3e9683d7/01a145990eba15fc60e91e1786b054/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20662" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809380540x302.jpg" group-title="Football",PSG vs Paris FC - MATCHDAY 14 - French Ligue 1 2026/27
+https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 
