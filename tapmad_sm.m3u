@@ -3,8 +3,8 @@
 # Playlist name : Tapmad Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 02:31:13 PM 12-12-2026 (BD Time)
-# All channel : 3
+# Last Updated: 03:01:13 PM 12-12-2026 (BD Time)
+# All channel : 4
 #=================================
 
 #EXTINF:-1 tvg-id="tapmad-20711" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028645540x302.jpg" group-title="Cricket",Australia vs New Zealand - 1st Test - New Zealand Tour of Australia 2026/27
@@ -15,4 +15,7 @@ https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea
 
 #EXTINF:-1 tvg-id="tapmad-20388" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796979142540x302.jpg" group-title="Football",Fakirerpool Young Mens Club vs Abahani Ltd. Dhaka - Round 8 - Bangladesh Football League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
+
+#EXTINF:-1 tvg-id="tapmad-20815" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796218290540x302.jpg" group-title="Cricket",Melbourne Renegades vs Perth Scorchers - Group Stage - Big Bash League 2026/27
+https://vodintlv2.in-maa-1.linodeobjects.com/bigbash2026mens/promo/master.m3u8
 
