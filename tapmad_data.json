@@ -2,9 +2,9 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "12:31:15 AM 13-12-2026",
-    "total_matches": 19,
-    "live_match": 4,
+    "last_update_time": "01:01:21 AM 13-12-2026",
+    "total_matches": 21,
+    "live_match": 6,
     "upcoming_match": 15,
     "matches": [
         {
@@ -24,36 +24,6 @@
         },
         {
             "status": "LIVE",
-            "content_entity_id": 20677,
-            "title": "Al-Nassr vs Al-Shabab",
-            "header_name": "MATCHDAY 15 - Saudi Pro League 2026/27",
-            "description": "The  match of the Saudi Pro League  brings together some of the biggest football clubs and stars for another exciting season of top-flight Saudi football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Al-Nassr vs Al-Shabab live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-13 04:00:00",
-            "seo_title": "saudi-pro-league-al-nassr-vs-al-shabab-live",
-            "category_seo_title": "saudi-pro-league--al-nassr-vs-al-shabab-live",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796978959540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796978959540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "LIVE",
-            "content_entity_id": 20662,
-            "title": "PSG vs Paris FC",
-            "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
-            "description": "Watch PSG vs Paris FC live match online on tapmad. Follow exciting French football action featuring attacking play, tactical battles, goal-scoring opportunities, and key moments throughout the match. The PSG vs Paris FC match will take place on 12-Dec, Saturday, at 09:15 PM. Stream all Ligue 1 matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-13 04:15:00",
-            "seo_title": "psg-vs-paris-fc-ligue-one-live-match",
-            "category_seo_title": "psg-vs-paris fc-ligue-one-live-match",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796809380540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809380540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "LIVE",
             "content_entity_id": 20754,
             "title": "Malaga vs Barcelona",
             "header_name": "MATCHDAY 16 - LaLiga 2026/27",
@@ -68,7 +38,7 @@
             "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20666,
             "title": "Angers vs Strasbourg",
             "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
@@ -80,10 +50,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796818654540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://vodintlv2.in-maa-1.linodeobjects.com/promos/Ligue1/ImLovinIt/master.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20665,
             "title": "Nice vs Lens",
             "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
@@ -95,10 +65,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809755540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://vodintlv2.in-maa-1.linodeobjects.com/promos/Ligue1/ImLovinIt/master.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20664,
             "title": "Brest vs Troyes",
             "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
@@ -110,10 +80,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809636540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://vodintlv2.in-maa-1.linodeobjects.com/promos/Ligue1/ImLovinIt/master.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20663,
             "title": "Le Havre vs Le Mans",
             "header_name": "MATCHDAY 14 - French Ligue 1 2026/27",
@@ -125,7 +95,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796809505540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://vodintlv2.in-maa-1.linodeobjects.com/promos/Ligue1/ImLovinIt/master.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -288,6 +258,66 @@
             "category_seo_title": "laliga--real-madrid-vs-osasuna-live",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985839540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796985839540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20752,
+            "title": "Espanyol vs Celta",
+            "header_name": "MATCHDAY 16 - LaLiga 2026/27",
+            "description": "The  match of the LaLiga  brings together some of the biggest football clubs and stars for another exciting campaign of top-flight Spanish football. Featuring fast-paced attacks, skillful defending, world-class talent, and thrilling goals, every match promises intense competition throughout the season. Watch Espanyol vs Celta live in HD on tapmad with official match coverage and uninterrupted streaming. Catch every goal, assist, save, and match-defining moment live on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-15 08:00:00",
+            "seo_title": "laliga-espanyol-vs-celta-live",
+            "category_seo_title": "laliga--espanyol-vs-celta-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796985942540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796985942540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20816,
+            "title": "Brisbane Heat vs Sydney Sixers",
+            "header_name": "Group Stage - Big Bash League 2026/27",
+            "description": "Watch Big Bash League 2026/27 live on tapmad. The BRH vs SYS brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd T20 is scheduled to be played on 15-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-15 20:15:00",
+            "seo_title": "brh-vs-sys-2nd-t20-live",
+            "category_seo_title": "brh-vs-sys-2nd-t20-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796284995540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796284995540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20817,
+            "title": "Sydney Thunder vs Adelaide Strikers",
+            "header_name": "Group Stage - Big Bash League 2026/27",
+            "description": "Watch Big Bash League 2026/27 live on tapmad. The SCT vs ADS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd T20 is scheduled to be played on 30-Dec-1899 at 12:00 AM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-16 20:15:00",
+            "seo_title": "sct-vs-ads-3rd-t20-live",
+            "category_seo_title": "sct-vs-ads-3rd-t20-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796286774540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796286774540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20716,
+            "title": "India vs Sri Lanka",
+            "header_name": "2nd ODI - Sri Lanka Tour of India 2026",
+            "description": "Watch Sri Lanka Tour of India 2026 live on tapmad. The IND vs SL brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 2nd ODI is scheduled to be played on 16-Dec-2026 at 01:30 PM . Fans can watch Sri Lanka Tour of India 2026live on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-16 20:30:00",
+            "seo_title": "ind-vs-sl-2nd-odi-live",
+            "category_seo_title": "ind-vs-sl-2nd-odi-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796886690540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796886690540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
