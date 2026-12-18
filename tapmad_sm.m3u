@@ -3,8 +3,8 @@
 # Playlist name : Tapmad Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 04:01:22 PM 18-12-2026 (BD Time)
-# All channel : 6
+# Last Updated: 04:31:22 PM 18-12-2026 (BD Time)
+# All channel : 4
 #=================================
 
 #EXTINF:-1 tvg-id="tapmad-20705" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796034944540x302.jpg" group-title="Cricket",South Africa vs England - 1st Test - England Tour of South Africa 2026/27
@@ -13,15 +13,9 @@ https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea
 #EXTINF:-1 tvg-id="tapmad-20819" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796287146540x302.jpg" group-title="Cricket",Melbourne Stars vs Adelaide Strikers - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8
 
-#EXTINF:-1 tvg-id="tapmad-20398" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797541217540x302.jpg" group-title="Football",Arambagh Krira Shangha vs Fakirerpool Young Mens Club - Round 9 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a14a4cd93615fc600b1e3e9683e8/01a14a5761541567ee931e109fa576/main.m3u8
-
 #EXTINF:-1 tvg-id="tapmad-20396" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797233693540x302.jpg" group-title="Football",Chattogram City FC vs Rahamatgonj MFS - Round 9 - Bangladesh Football League 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154e351d61ea557841e1612cf79/01a154e3809215fc60e91e1786b098/main.m3u8
 
 #EXTINF:-1 tvg-id="tapmad-20395" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797233614540x302.jpg" group-title="Football",Brothers Union Ltd vs Bashundhara Kings - Round 9 - Bangladesh Football League 2026/27
 https://multiregion-asia-cdn.tapmad.com/v1/01a154de56151ea540a81c2b41b77a/01a154de85c41567ee931e109fa5a5/main.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-20394" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797233526540x302.jpg" group-title="Football",Fortis FC Ltd. vs PWD Sports Club - Round 9 - Bangladesh Football League 2026/27
-https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8
 
