@@ -2,9 +2,9 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "07:31:26 PM 19-12-2026",
-    "total_matches": 19,
-    "live_match": 4,
+    "last_update_time": "08:01:17 PM 19-12-2026",
+    "total_matches": 18,
+    "live_match": 3,
     "upcoming_match": 15,
     "matches": [
         {
@@ -20,7 +20,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796886853540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
+            "stream_url": "https://serieAleague.akamaized.net/hls/live/2107107/A1@25853-tapmad/master.m3u8"
         },
         {
             "status": "LIVE",
@@ -36,21 +36,6 @@
             "is_sports": true,
             "is_channel": true,
             "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a80166b1ea557841e1612cf55/01a14a8047211ea557841e1612cf58/main.m3u8"
-        },
-        {
-            "status": "LIVE",
-            "content_entity_id": 21157,
-            "title": "World Championship Endurance Race",
-            "header_name": "Match - FEI Endurance World Championships 2026",
-            "description": "Watch FEI Endurance World Championship 2026 live on tapmad. Hosted at Butheeb International Endurance Village in Abu Dhabi, UAE, the prestigious championship brings the world's top endurance riders and horses together to compete for individual and team world titles. Experience an extraordinary test of stamina, strategy, horsemanship, and horse welfare across a challenging 160km desert course. Follow every stage, veterinary checkpoint, and championship moment. Watch FEI Endurance World Championship 2026 live in HD on tapmad via app, web, or Smart TV.",
-            "start_time_bd": "2026-12-19 13:15:00",
-            "seo_title": "fei-endurance-world-championship-butheeb-2026",
-            "category_seo_title": "fei-endurance-world-championship-butheeb-2026",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797417147540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797417147540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a1548c4faf15fc600b1e3e968408/01a1548c7fde1ea557841e1612cf76/main.m3u8"
         },
         {
             "status": "LIVE",
