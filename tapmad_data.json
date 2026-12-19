@@ -2,41 +2,11 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "10:31:16 PM 19-12-2026",
-    "total_matches": 19,
-    "live_match": 4,
+    "last_update_time": "11:01:27 PM 19-12-2026",
+    "total_matches": 18,
+    "live_match": 3,
     "upcoming_match": 15,
     "matches": [
-        {
-            "status": "LIVE",
-            "content_entity_id": 20717,
-            "title": "India vs Sri Lanka",
-            "header_name": "3rd ODI - Sri Lanka Tour of India 2026",
-            "description": "Watch Sri Lanka Tour of India 2026 live on tapmad. The IND vs SL brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 3rd ODI is scheduled to be played on 19-Dec-2026 at 01:30 PM . Fans can watch Sri Lanka Tour of India 2026live on tapmad via web, app, or smart TV.",
-            "start_time_bd": "2026-12-19 20:30:00",
-            "seo_title": "ind-vs-sl-3rd-odi-live",
-            "category_seo_title": "ind-vs-sl-3rd-odi-live",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796886853540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796886853540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8"
-        },
-        {
-            "status": "LIVE",
-            "content_entity_id": 20705,
-            "title": "South Africa vs England",
-            "header_name": "1st Test - England Tour of South Africa 2026/27",
-            "description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 17-Dec-2026 at 02:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
-            "start_time_bd": "2026-12-17 20:00:00",
-            "seo_title": "sa-vs-eng-1st-test-live",
-            "category_seo_title": "sa-vs-eng-1st-test-live",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796034944540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796034944540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": "https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8"
-        },
         {
             "status": "LIVE",
             "content_entity_id": 20761,
@@ -68,7 +38,7 @@
             "stream_url": "https://multiregion-asia-cdn.tapmad.com/v1/01a154a641d51567ee931e109fa59f/01a154a676281ea557841e1612cf77/main.m3u8"
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20768,
             "title": "Osasuna vs Villarreal",
             "header_name": "MATCHDAY 17 - LaLiga 2026/27",
@@ -80,7 +50,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797412350540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://vodnewv2.in-maa-1.linodeobjects.com/promos/Tapmadpromo/master.m3u8"
         },
         {
             "status": "UPCOMING",
@@ -108,6 +78,21 @@
             "category_seo_title": "aus-vs-nz-2nd-test-live",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796028814540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796028814540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20705,
+            "title": "South Africa vs England",
+            "header_name": "1st Test - England Tour of South Africa 2026/27",
+            "description": "Watch England Tour of South Africa 2026/27 live on tapmad. The SA vs ENG brings two competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 1st Test is scheduled to be played on 17-Dec-2026 at 02:00 PM . Fans can watch England Tour of South Africa 2026/27live on tapmad via web, app, or smart TV.",
+            "start_time_bd": "2026-12-20 20:00:00",
+            "seo_title": "sa-vs-eng-1st-test-live",
+            "category_seo_title": "sa-vs-eng-1st-test-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796034944540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1796034944540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
