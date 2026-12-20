@@ -2,10 +2,10 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "01:01:15 AM 21-12-2026",
+    "last_update_time": "01:31:35 AM 21-12-2026",
     "total_matches": 13,
-    "live_match": 2,
-    "upcoming_match": 11,
+    "live_match": 3,
+    "upcoming_match": 10,
     "matches": [
         {
             "status": "LIVE",
@@ -35,10 +35,10 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797414265540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8"
+            "stream_url": ""
         },
         {
-            "status": "UPCOMING",
+            "status": "LIVE",
             "content_entity_id": 20764,
             "title": "Deportivo vs Real Madrid",
             "header_name": "MATCHDAY 17 - LaLiga 2026/27",
@@ -50,7 +50,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797414593540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8"
         },
         {
             "status": "UPCOMING",
