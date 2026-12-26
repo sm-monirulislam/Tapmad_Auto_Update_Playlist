@@ -3,8 +3,8 @@
 # Playlist name : Tapmad Playlist
 # Developed by: Monirul Islam
 # Telegram group : https://t.me/sm_iptv_bd
-# Last Updated: 04:01:26 PM 26-12-2026 (BD Time)
-# All channel : 6
+# Last Updated: 04:31:23 PM 26-12-2026 (BD Time)
+# All channel : 3
 #=================================
 
 #EXTINF:-1 tvg-id="tapmad-20826" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797931462540x302.jpg" group-title="Cricket",Sydney Sixers vs Brisbane Heat - Group Stage - Big Bash League 2026/27
@@ -12,15 +12,6 @@ https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc0642156
 
 #EXTINF:-1 tvg-id="tapmad-20706" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1796035141540x302.jpg" group-title="Cricket",South Africa vs England - 2nd Test - England Tour of South Africa 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-20407" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010324540x302.jpg" group-title="Football",Rahamatgonj MFS vs Fortis FC Ltd. - Round 10 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145d823d515fc600b1e3e9683de/01a145dc15751ea540a81c2b41b754/main.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-20406" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010262540x302.jpg" group-title="Football",Fakirerpool Young Mens Club vs Brothers Union Ltd - Round 10 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145b15ce115fc600b1e3e9683db/01a145b24db11ea557841e1612cf4c/main.m3u8
-
-#EXTINF:-1 tvg-id="tapmad-20405" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798010196540x302.jpg" group-title="Football",City Club vs Abahani Ltd. Dhaka - Round 10 - Bangladesh Football League 2026/27
-https://tencent-cdn.tapmad.com/v1/01a145abfb3a1ea540a81c2b41b751/01a145ae0ac115fc600b1e3e9683da/main.m3u8
 
 #EXTINF:-1 tvg-id="tapmad-20827" tvg-logo="https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797931696540x302.jpg" group-title="Cricket",Perth Scorchers vs Melbourne Stars - Group Stage - Big Bash League 2026/27
 https://tencent-cdn.tapmad.com/v1/01a14a9fb90c15fc60e91e1786b061/01a14a9feb881ea540a81c2b41b75e/main.m3u8
