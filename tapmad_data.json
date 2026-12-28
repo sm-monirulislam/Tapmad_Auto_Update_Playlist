@@ -2,10 +2,10 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "03:01:17 PM 28-12-2026",
-    "total_matches": 10,
+    "last_update_time": "03:31:16 PM 28-12-2026",
+    "total_matches": 13,
     "live_match": 2,
-    "upcoming_match": 8,
+    "upcoming_match": 11,
     "matches": [
         {
             "status": "LIVE",
@@ -35,7 +35,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797936289540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14ab8af8915fc600b1e3e9683f0/01a14ab953dd1ea540a81c2b41b75f/main.m3u8"
+            "stream_url": ""
         },
         {
             "status": "UPCOMING",
@@ -63,6 +63,51 @@
             "category_seo_title": "hh-vs-sta-16th-t20-live",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798013609540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798013610540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20411,
+            "title": "City Club vs Dhaka Wanderers Club",
+            "header_name": "MATCHDAY 10 - Federation Cup 2026/27",
+            "description": "Watch City Club vs Dhaka Wanderers Club in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The City Club vs Dhaka Wanderers Club match will take place on 29-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-29 20:30:00",
+            "seo_title": "federation-cup-football-live",
+            "category_seo_title": "federation-cup-football-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449332540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798449332540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20409,
+            "title": "Bashundhara Kings vs PWD Sports Club",
+            "header_name": "MATCHDAY 10 - Federation Cup 2026/27",
+            "description": "Watch Bashundhara Kings vs PWD Sports Club in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Bashundhara Kings vs PWD Sports Club match will take place on 29-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-29 20:30:00",
+            "seo_title": "federation-cup-football-live",
+            "category_seo_title": "federation-cup-football-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449187540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798449187540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20410,
+            "title": "Bangladesh Police FC vs Arambagh Krira Shangha",
+            "header_name": "MATCHDAY 10 - Federation Cup 2026/27",
+            "description": "Watch Bangladesh Police FC vs Arambagh Krira Shangha in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Bangladesh Police FC vs Arambagh Krira Shangha match will take place on 29-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-29 20:30:00",
+            "seo_title": "federation-cup-football-live",
+            "category_seo_title": "federation-cup-football-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449266540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798449266540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
