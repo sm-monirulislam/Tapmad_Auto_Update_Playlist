@@ -2,9 +2,9 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "07:01:25 PM 28-12-2026",
-    "total_matches": 15,
-    "live_match": 2,
+    "last_update_time": "07:31:14 PM 28-12-2026",
+    "total_matches": 14,
+    "live_match": 1,
     "upcoming_match": 13,
     "matches": [
         {
@@ -21,21 +21,6 @@
             "is_sports": true,
             "is_channel": true,
             "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
-        },
-        {
-            "status": "LIVE",
-            "content_entity_id": 20829,
-            "title": "Brisbane Heat vs Adelaide Strikers",
-            "header_name": "Group Stage - Big Bash League 2026/27",
-            "description": "Watch Big Bash League 2026/27 live on tapmad. The BRH vs ADS brings three competitive cricket sides together for an exciting international series. Featuring quality batting, disciplined bowling, powerful hitting, and intense matchups, every game delivers thrilling cricket action. The 15th T20 is scheduled to be played on 28-Dec-2026 at 01:15 PM . Fans can watch Big Bash League 2026/27live on tapmad via web, app, or smart TV.",
-            "start_time_bd": "2026-12-28 20:15:00",
-            "seo_title": "brh-vs-ads-15th-t20-live",
-            "category_seo_title": "brh-vs-ads-15th-t20-live",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1797936289540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1797936289540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
         },
         {
             "status": "UPCOMING",
@@ -84,21 +69,6 @@
         },
         {
             "status": "UPCOMING",
-            "content_entity_id": 20409,
-            "title": "Bashundhara Kings vs PWD Sports Club",
-            "header_name": "MATCHDAY 10 - Federation Cup 2026/27",
-            "description": "Watch Bashundhara Kings vs PWD Sports Club in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Bashundhara Kings vs PWD Sports Club match will take place on 29-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2026-12-29 20:30:00",
-            "seo_title": "federation-cup-football-live",
-            "category_seo_title": "federation-cup-football-live",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449187540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798449187540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "UPCOMING",
             "content_entity_id": 20410,
             "title": "Bangladesh Police FC vs Arambagh Krira Shangha",
             "header_name": "MATCHDAY 10 - Federation Cup 2026/27",
@@ -108,6 +78,21 @@
             "category_seo_title": "federation-cup-football-live",
             "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449266540x302.jpg",
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798449266540x302.jpg",
+            "is_sports": true,
+            "is_channel": true,
+            "stream_url": ""
+        },
+        {
+            "status": "UPCOMING",
+            "content_entity_id": 20409,
+            "title": "Bashundhara Kings vs PWD Sports Club",
+            "header_name": "MATCHDAY 10 - Federation Cup 2026/27",
+            "description": "Watch Bashundhara Kings vs PWD Sports Club in the The Federation Cup 2026. The Federation Cup 2026/27 brings together Bangladesh's leading football clubs for an exciting domestic cup competition. Featuring attacking football, tactical battles, goal-scoring opportunities, defensive challenges, and competitive matches, the tournament delivers thrilling action throughout the season. The Bashundhara Kings vs PWD Sports Club match will take place on 29-Dec, at 02:30 PM. Stream all Federation Cup 2026 matches online on tapmad via app, web, or smart TV.",
+            "start_time_bd": "2026-12-29 20:30:00",
+            "seo_title": "federation-cup-football-live",
+            "category_seo_title": "federation-cup-football-live",
+            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798449187540x302.jpg",
+            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798449187540x302.jpg",
             "is_sports": true,
             "is_channel": true,
             "stream_url": ""
