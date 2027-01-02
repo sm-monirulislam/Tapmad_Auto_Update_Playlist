@@ -2,9 +2,9 @@
     "name": "Tapmad Auto Update Playlist",
     "owner": "Monirul Islam",
     "telegram_channel": "https://t.me/sm_iptv_bd",
-    "last_update_time": "05:01:10 PM 02-01-2027",
-    "total_matches": 18,
-    "live_match": 3,
+    "last_update_time": "05:23:53 PM 02-01-2027",
+    "total_matches": 16,
+    "live_match": 1,
     "upcoming_match": 15,
     "matches": [
         {
@@ -20,37 +20,7 @@
             "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798456097540x302.jpg",
             "is_sports": true,
             "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "LIVE",
-            "content_entity_id": 21395,
-            "title": "Dhaka Wanderers Club vs Rahamatgonj MFS - Round 11",
-            "header_name": "Round 11 - Bangladesh Football League 2026/27",
-            "description": "Watch Dhaka Wanderers Club vs Rahamatgonj MFS in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Dhaka Wanderers Club vs Rahamatgonj MFS match will take place on 02-Jan, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2027-01-02 20:30:00",
-            "seo_title": "bangladesh-football-league-2026",
-            "category_seo_title": "bangladesh-football-league-2026",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716749540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798716749540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
-        },
-        {
-            "status": "LIVE",
-            "content_entity_id": 21394,
-            "title": "Abahani Ltd. Dhaka vs Fortis FC Ltd.",
-            "header_name": "Round 11 - Bangladesh Football League 2026/27",
-            "description": "Watch Abahani Ltd. Dhaka vs Fortis FC Ltd. in the Bangladesh Football League 2026/27. The match brings exciting domestic football action, featuring attacking play, tactical battles, defensive challenges, and goal-scoring opportunities. The Abahani Ltd. Dhaka vs Fortis FC Ltd. match will take place on 02-Jan, at 02:30 PM. Stream all Bangladesh Football League 2026 matches online on tapmad via app, web, or smart TV.",
-            "start_time_bd": "2027-01-02 20:30:00",
-            "seo_title": "bangladesh-football-league-2026",
-            "category_seo_title": "bangladesh-football-league-2026",
-            "thumbnail": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelFeaturedAppthumb/1798716630540x302.jpg",
-            "tv_image": "https://d34080pnh6e62j.cloudfront.net/images/channels/ChannelTVImage/1798716630540x302.jpg",
-            "is_sports": true,
-            "is_channel": true,
-            "stream_url": ""
+            "stream_url": "https://tencent-cdn.tapmad.com/v1/01a14abbcff31ea540a81c2b41b760/01a14abc06421567ee931e109fa577/main.m3u8"
         },
         {
             "status": "UPCOMING",
